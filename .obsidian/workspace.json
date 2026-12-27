@@ -1,0 +1,232 @@
+{
+  "main": {
+    "id": "20384922a76732a3",
+    "type": "split",
+    "children": [
+      {
+        "id": "aafa25aee65b28e8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b61148f4ded5b9cd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "cb28c3642bd5af17",
+    "type": "split",
+    "children": [
+      {
+        "id": "32bb1d68b08a28df",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7d8c9c4c56a52288",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "18a6702235fdfb5e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "byRelevance"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "ff0acca0c247bccc",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 232.1666717529297
+  },
+  "right": {
+    "id": "d5ca64ce65d586fa",
+    "type": "split",
+    "children": [
+      {
+        "id": "b159b516c14caf5f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "463377867c590f4f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "README.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "876707b93d3709ca",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "README.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "27a62f9cf524b442",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "871d12a76bc82470",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "15afa9d88fc6045c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "README.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "b61148f4ded5b9cd",
+  "lastOpenFiles": [
+    "H-网页与多模态智能体/01-WASP.pdf",
+    "G-基准与评估方法/06-PIDS-Bench.pdf",
+    "G-基准与评估方法/05-Firewalls-or-Stronger-Benchmarks.pdf",
+    "G-基准与评估方法/04-ToolEmu.pdf",
+    "G-基准与评估方法/03-AgentHarm.pdf",
+    "G-基准与评估方法/02-Agent-Security-Bench.pdf",
+    "F-多轮交互与长周期控制/03-Stop-Means-Stop.pdf",
+    "F-多轮交互与长周期控制/02-Adaptive-Adversaries.pdf",
+    "F-多轮交互与长周期控制/01-tau-bench.pdf",
+    "E-隐私与信息流/03-AgentPrivArena.pdf",
+    "E-隐私与信息流/02-RTBAS.pdf",
+    "README.md",
+    "file:C:/Users/17002/Desktop/Direction/2. 智能体攻防.md",
+    "论文索引.md",
+    "导读/阅读笔记模板.md",
+    "导读/领域地图.canvas",
+    "导读/05-选题与两周阅读计划.md",
+    "导读/04-前沿与可比性.md",
+    "导读/03-日程案例.md",
+    "导读/02-代表论文与前沿.md",
+    "导读/01-领域地图.md",
+    "03-选题探索与阅读模板.md",
+    "01-领域地图.md",
+    "02-代表论文与前沿.md",
+    "04-论文完整索引.md",
+    "Agent-Security-Map.canvas",
+    "Codex-深度导读/README.md",
+    "Codex-深度导读/阅读笔记模板.md",
+    "Codex-深度导读/研究地图.md",
+    "Codex-深度导读/前沿与可比性.md",
+    "Codex-深度导读/论文索引.md",
+    "Codex-深度导读/两周探索.md",
+    "Codex-深度导读/方向筛选矩阵.md",
+    "metadata/README.md",
+    "file:C:/Users/17002/Desktop/Teach/高二-3/第1次课/课堂习题/课堂习题原题与详解.md"
+  ]
+}
