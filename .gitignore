@@ -1,6 +1,5 @@
-# Obsidian 本机工作区、缓存和回收站
-/.obsidian/workspace*.json
-/.obsidian/cache/
+# Obsidian 本地配置和回收站
+/.obsidian/
 /.trash/
 
 # 系统生成的文件
