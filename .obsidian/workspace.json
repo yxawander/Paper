@@ -4,24 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "aafa25aee65b28e8",
+        "id": "ef684f72b161515f",
         "type": "tabs",
         "children": [
           {
-            "id": "b61148f4ded5b9cd",
+            "id": "1eb5bef7bf83a2a2",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
-                "mode": "preview",
+                "file": "文献分类索引.md",
+                "mode": "source",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "文献分类索引"
             }
           }
         ]
@@ -86,7 +86,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 232.1666717529297
+    "width": 239.5
   },
   "right": {
     "id": "d5ca64ce65d586fa",
@@ -102,8 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
-                "collapseAll": false,
+                "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
@@ -164,7 +163,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -173,7 +171,8 @@
               "title": "大纲"
             }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
@@ -191,20 +190,24 @@
       "bases:新建数据库": false
     }
   },
-  "active": "b61148f4ded5b9cd",
+  "active": "1eb5bef7bf83a2a2",
   "lastOpenFiles": [
-    "H-网页与多模态智能体/01-WASP.pdf",
-    "G-基准与评估方法/06-PIDS-Bench.pdf",
-    "G-基准与评估方法/05-Firewalls-or-Stronger-Benchmarks.pdf",
-    "G-基准与评估方法/04-ToolEmu.pdf",
-    "G-基准与评估方法/03-AgentHarm.pdf",
-    "G-基准与评估方法/02-Agent-Security-Bench.pdf",
-    "F-多轮交互与长周期控制/03-Stop-Means-Stop.pdf",
-    "F-多轮交互与长周期控制/02-Adaptive-Adversaries.pdf",
-    "F-多轮交互与长周期控制/01-tau-bench.pdf",
-    "E-隐私与信息流/03-AgentPrivArena.pdf",
-    "E-隐私与信息流/02-RTBAS.pdf",
+    "文献分类索引.md",
     "README.md",
+    "C-工具权限与MCP/12-Airlock.pdf",
+    "D-多智能体安全/08-MASIF.pdf",
+    "C-工具权限与MCP/11-Malicious-Agent-Skills.pdf",
+    "F-多轮交互与长周期控制/04-AgentDoS.pdf",
+    "D-多智能体安全/07-Agent-Smith.pdf",
+    "E-隐私与信息流/06-MASLeak.pdf",
+    "H-网页与多模态智能体/02-OS-Harm.pdf",
+    "B-长期记忆与RAG/11-Overcoming-the-Retrieval-Barrier.pdf",
+    "B-长期记忆与RAG/10-FragFuse.pdf",
+    "C-工具权限与MCP/10-AttriGuard.pdf",
+    "tmp/pdfs/localcopies/check.png",
+    "2026-前沿路线.md",
+    "新增PDF许可.md",
+    "file:C:/Users/17002/Desktop/Agent-Security-Conference-Landscape-2023-2026/README.md",
     "file:C:/Users/17002/Desktop/Direction/2. 智能体攻防.md",
     "论文索引.md",
     "导读/阅读笔记模板.md",
@@ -226,7 +229,6 @@
     "Codex-深度导读/论文索引.md",
     "Codex-深度导读/两周探索.md",
     "Codex-深度导读/方向筛选矩阵.md",
-    "metadata/README.md",
-    "file:C:/Users/17002/Desktop/Teach/高二-3/第1次课/课堂习题/课堂习题原题与详解.md"
+    "metadata/README.md"
   ]
 }
